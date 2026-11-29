@@ -8,7 +8,7 @@
 
 // by these  i get index where curr element is greater or smaller then , i count possible subarrays .. by doing (leftCount * rightCount ) in both smallest and largest
 
-
+//Here make sure that integer overflow things .. So use Long everywhere
 class Solution {
 
     public int[] NextSmallerE(int[] arr) {
