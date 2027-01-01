@@ -21,3 +21,30 @@ class Solution {
         return ans;
     }
 }
+
+
+
+//By using DFS technique
+// Solve this 
+
+class Solution {
+ 
+
+    public void dfs(TreeNode root, int level, int []info){
+        if(root == null)return;
+
+        if(info[0]<level){
+            info[0] = level;
+            info[1] = root.val;
+        }
+        level++;
+        dfs(root.left,level ,info);
+        dfs(root.right,level,info);
+    }
+
+    public int findBottomLeftValue(TreeNode root) {
+        int[] info = {0,root.val};
+        dfs(root,0,info);
+        return info[1];
+    }
+}
